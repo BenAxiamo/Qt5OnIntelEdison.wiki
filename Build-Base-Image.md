@@ -1,0 +1,1 @@
+Follow the instruction from http://www.intel.com/content/dam/support/us/en/documents/edison/sb/edisonbsp_ug_331188007.pdf
