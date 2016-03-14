@@ -2,7 +2,6 @@ Follow the instruction from http://www.intel.com/content/dam/support/us/en/docum
 
 * `wget https://downloadmirror.intel.com/24910/eng/edison-src-ww18-15.tgz`
 * `tar -xvf edison-src-ww18-15.tgz `
-* `cd edison-src`
 * `mkdir build`
 * `mkdir build/bitbake_download_dir`
 * `mkdir build/bitbake_sstate_dir`
