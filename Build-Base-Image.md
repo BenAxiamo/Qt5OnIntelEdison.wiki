@@ -8,5 +8,5 @@ Follow the instruction from http://www.intel.com/content/dam/support/us/en/docum
 * `cd edison-src/`
 * `./meta-intel-edison/setup.sh --dl_dir=../build/bitbake_download_dir --sstate_dir=../build/bitbake_sstate_dir`
 
-source poky/oe-init-build-env
-bitbake edison-image
+* source poky/oe-init-build-env
+* bitbake edison-image
