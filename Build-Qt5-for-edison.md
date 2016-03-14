@@ -6,10 +6,5 @@ https://wiki.yoctoproject.org/wiki/Releases
 1. Edit yocto/build/conf/bblayers.conf to add the meta-qt5 layer at the end:
  ${BSPDIR}/sources/meta-qt5 \
 
-edit meta-qt5/recipes-qt/qt5/qtmultimedia_git.bb
-before:
-
-EXTRA_QMAKEVARS_PRE += "${@bb.utils.contains('PACKAGECONFIG', 'gstreamer gstreamer010', '', 'CONFIG+=done_config_gstreamer', d)}"
-
-after:
-EXTRA_QMAKEVARS_PRE += "${@bb.utils.contains('PACKAGECONFIG', 'gstreamer gstreamer010', '', 'CONFIG+=done_config_gstreamer', d)}"
+add a file qtbase_5.2.1.bbappend with content:
+PACKAGECONFIG[noqpa] = "-no-qpa-platform-guard"
