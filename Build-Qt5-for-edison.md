@@ -7,4 +7,10 @@ https://wiki.yoctoproject.org/wiki/Releases
  ${BSPDIR}/sources/meta-qt5 \
 
 add a file qtbase_5.2.1.bbappend with content:
+`PACKAGECONFIG += "gui sql-sqlite nofreetype noqpa"
+PACKAGECONFIG[gui] = "-gui,-no-gui"
+PACKAGECONFIG[eglfs] = "-eglfs,-no-eglfs"
+PACKAGECONFIG[gif] = ",-no-gif"
+PACKAGECONFIG[nofreetype] = "-no-freetype"
 PACKAGECONFIG[noqpa] = "-no-qpa-platform-guard"
+`
