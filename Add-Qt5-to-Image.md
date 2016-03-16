@@ -25,5 +25,6 @@ IMAGE_ROOTFS_SIZE = "1048576"
 IMAGE_INSTALL += "qtbase"
 
 **Bitbake toolchain**
-bitbake meta-toolchain-qt5
+bitbake edison-image -c populate_sdk
+
 
