@@ -1,3 +1,6 @@
 After building the image, run 
-../meta-intel-edison/utils/flash/postBuild.sh
+* ../meta-intel-edison/utils/flash/postBuild.sh
 
+Start the script:
+edison-src/build/toFlash$ ./flashall.sh 
+Then plug both usb cables on the SparkFun Baseblock
