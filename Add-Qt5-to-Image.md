@@ -15,3 +15,15 @@ PACKAGECONFIG[nofreetype] = "-no-freetype"
 PACKAGECONFIG[noqpa] = "-no-qpa-platform-guard"
 `
 * bitbake qtbase
+
+**Edit the rootfs partition size**
+/meta-intel-edison/meta-intel-edison-distro/recipes-core/images/edison-image.bb
+change size to:
+IMAGE_ROOTFS_SIZE = "1048576"
+
+**Add qt to the image**
+IMAGE_INSTALL += "qtbase"
+
+**Bitbake toolchain**
+bitbake meta-toolchain-qt5
+
