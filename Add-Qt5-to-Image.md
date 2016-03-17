@@ -25,9 +25,10 @@ IMAGE_ROOTFS_SIZE = "1048576"
 IMAGE_INSTALL += "qtbase"
 
 **Bitbake toolchain**
+2 variants:
+bitbake meta-toolchain-qt5
 bitbake edison-image -c populate_sdk
 
 **Install toolchain**
 run tmp/deploy/sdk/poky-edison-eglibc-x86_64-edison-image-core2-32-toolchain-1.6.1.sh
-
 
