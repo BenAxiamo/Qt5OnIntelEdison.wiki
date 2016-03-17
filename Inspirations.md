@@ -1,0 +1,1 @@
+* http://wiki.wandboard.org/index.php/Building_Qt5_using_yocto_on_Wandboard
