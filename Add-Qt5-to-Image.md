@@ -27,6 +27,9 @@ IMAGE_INSTALL += "qtbase"
 **Bitbake toolchain**
 2 variants:
 bitbake meta-toolchain-qt5
+-> Apply Patch:
+http://lists.openembedded.org/pipermail/openembedded-devel/2015-February/100389.html
+
 bitbake edison-image -c populate_sdk
 
 **Install toolchain**
