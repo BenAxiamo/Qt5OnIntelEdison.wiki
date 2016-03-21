@@ -17,3 +17,7 @@
 * Jobs are stored under /var/lib/jenkins/jobs. Copy the <JobName>config.xml file. Then hit "reload configuration from disk" under "manage jenkins"
 * Make sure jenkins has permissions: sudo chown jenkins -R /var/lib/jenkins/jobs
 
+** Control CPU Load**
+Control number of threads and BB uses and number of thread make uses in build/local.conf
+BB_NUMBER_THREADS = "2"
+PARALLEL_MAKE = "-j 2"
