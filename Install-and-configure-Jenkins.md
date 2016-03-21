@@ -11,3 +11,7 @@
 * 1. Install Git plugin
 * 2. Manage Jenkins -> Configure Global Security -> Enable Security
 * 3. Security of your choice unix groups or Jenkins own Database are simplest options
+
+
+**Copy Jobs:**
+Jobs are stored under /var/lib/jenkins/jobs. Copy the <JobName>config.xml file. Then hit "reload configuration from disk" under "manage jenkins"
