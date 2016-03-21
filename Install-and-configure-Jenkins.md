@@ -3,10 +3,10 @@ wget -q -O - https://jenkins-ci.org/debian/jenkins-ci.org.key | sudo apt-key add
 	sudo apt-get update
 	sudo apt-get install jenkins
 
-sudo service jenkins start
+* sudo service jenkins start
 
 
-open localhost:8080 in Browser
-1. Install Git plugin
-2. Manage Jenkins -> Configure Global Security -> Enable Security
-3. Security of your choice unix groups or Jenkins own Database are simplest options
+* open localhost:8080 in Browser
+* 1. Install Git plugin
+* 2. Manage Jenkins -> Configure Global Security -> Enable Security
+* 3. Security of your choice unix groups or Jenkins own Database are simplest options
