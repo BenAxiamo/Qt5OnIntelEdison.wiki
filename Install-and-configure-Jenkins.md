@@ -14,4 +14,6 @@
 
 
 **Copy Jobs:**
-Jobs are stored under /var/lib/jenkins/jobs. Copy the <JobName>config.xml file. Then hit "reload configuration from disk" under "manage jenkins"
+* Jobs are stored under /var/lib/jenkins/jobs. Copy the <JobName>config.xml file. Then hit "reload configuration from disk" under "manage jenkins"
+* Make sure jenkins has permissions: sudo chown jenkins -R /var/lib/jenkins/jobs
+
