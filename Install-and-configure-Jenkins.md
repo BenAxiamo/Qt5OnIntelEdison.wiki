@@ -1,10 +1,12 @@
-wget -q -O - https://jenkins-ci.org/debian/jenkins-ci.org.key | sudo apt-key add -
-sudo sh -c 'echo deb http://pkg.jenkins-ci.org/debian binary/ > /etc/apt/sources.list.d/jenkins.list'
-sudo apt-get update
-sudo apt-get install jenkins
+        wget -q -O - https://jenkins-ci.org/debian/jenkins-ci.org.key | sudo apt-key add -
+	sudo sh -c 'echo deb http://pkg.jenkins-ci.org/debian binary/ > /etc/apt/sources.list.d/jenkins.list'
+	sudo apt-get update
+	sudo apt-get install jenkins
 
 sudo service jenkins start
 
 
 open localhost:8080 in Browser
-1. Install Github plugin
+1. Install Git plugin
+2. Manage Jenkins -> Configure Global Security -> Enable Security
+3. Security of your choice unix groups or Jenkins own Database are simplest options
