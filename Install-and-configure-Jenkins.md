@@ -10,6 +10,7 @@
 * open localhost:8080 in Browser
 *  Install Git plugin
 *  Install Purge Job History Plugin
+*  Install EnvInject Plugin
 *  Install Multijob plugin
 
 * Manage Jenkins -> Configure Global Security -> Enable Security
