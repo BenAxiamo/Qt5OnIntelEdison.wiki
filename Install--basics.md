@@ -1,4 +1,4 @@
-sudo apt-get install htop
-sudo apt-get install buildessential
-sudo apt-get install vim
+sudo apt-get install buildessential chrpath texinfo gawk
+optional: sudo apt-get install htop vim
+
 
