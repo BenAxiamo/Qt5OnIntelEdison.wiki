@@ -1,0 +1,1 @@
+meta-toolchain-qt5 -c populate_sdk
